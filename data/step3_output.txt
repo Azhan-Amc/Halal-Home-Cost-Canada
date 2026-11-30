@@ -1,0 +1,29 @@
+Tests against published figures:
+  OK   ON tax, $750,000 (ontario.ca formula)                got  11,475.00  expected  11,475.00
+  OK   ON FTHB refund at 20% share (Manzil calculator)      got     800.00  expected     800.00
+  OK   ON net LTT at 20% share (Manzil calculator)          got  10,675.00  expected  10,675.00
+  OK   ON tax, $300,000 (Ratehub example)                   got   2,975.00  expected   2,975.00
+  OK   BC tax, $3,000,000                                   got  68,000.00  expected  68,000.00
+  OK   BC tax, $3,500,000 (Pax Law 2026 table)              got  93,000.00  expected  93,000.00
+  OK   BC FTHB exemption, $847,500, 100% share              got   4,000.00  expected   4,000.00
+  OK   AB fees, $450,000 with $405,000 financed (CBC)       got     955.00  expected     955.00
+  OK   SK title fee, $700,000                               got   2,800.00  expected   2,800.00
+All tests passed.
+
+First-time buyer, 20% down: conventional (relief on 100%) vs co-ownership (relief on 20% share)
+Province       Price     Gross   Conv. net   Halal net  Extra cost
+ON           400,000     4,475         475       3,675       3,200
+ON           750,000    11,475       7,475      10,675       3,200
+ON         1,200,000    20,475      16,475      19,675       3,200
+Toronto      400,000     8,950         475       7,255       6,780
+Toronto      750,000    22,950      14,475      21,255       6,780
+Toronto    1,200,000    40,950      32,475      39,255       6,780
+BC           400,000     6,000           0       4,800       4,800
+BC           750,000    13,000       5,000      11,400       6,400
+BC         1,200,000    22,000      22,000      22,000           0
+AB           400,000       820         820         820           0
+AB           750,000     1,450       1,450       1,450           0
+AB         1,200,000     2,260       2,260       2,260           0
+SK           400,000     1,600       1,600       1,600           0
+SK           750,000     3,000       3,000       3,000           0
+SK         1,200,000     4,800       4,800       4,800           0

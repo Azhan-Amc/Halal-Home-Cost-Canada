@@ -1,0 +1,42 @@
+A. DECOMPOSITION ORDER (base case, 5-year term)
+                                      a then b    b then a     Shapley
+(a) profit rate                         63,422      64,980      64,201
+(b) monthly compounding                  2,867       1,309       2,088
+(c) admin fee                           12,000      12,000      12,000
+(d) legal, title, appraisal              4,700       4,700       4,700
+(e) land transfer                        3,200       3,200       3,200
+Pricing share (a+b)                      76.9%       76.9%       76.9%
+Total 86,189 in every order (pieces add up).
+
+B. EFFECTIVE ANNUAL COST OF FINANCING (5-year term)
+  Cash flows, halal: month 0 receive 600,000 - charges; months 1-60 pay instalment; month 60 repay balance.
+  Halal month 0: 600,000 - admin 12,000 - appraisal 700 - extra legal/title 4,000 = 583,300
+  Halal months 1-60: 4,183.44;  month 60 balance 545,911.72
+  Conventional month 0: 600,000; months 1-60: 3,374.41; month 60 balance 528,164.09
+                                            Conventional     Halal     Gap
+  Financing charges only (draft 3)                 4.71%     7.81%    3.10
+  Including net land transfer tax                  5.03%     8.31%    3.28
+  Note: land transfer tax is a cost of buying the home, not of the loan; version 2 spreads it over the term.
+
+C. JOINT SENSITIVITY: 5-year extra cost, ON $750k first-time
+  Conventional / Halal           6.85%       7.10%       7.35%       7.85%
+                    4.16%      100,546     108,041     115,549     130,601
+                    4.66%       86,189      93,684     101,192     116,244
+                    5.16%       71,778      79,273      86,782     101,834
+
+D. LOWEST AND HIGHEST OF THE 90 SCENARIOS (per $100k financed per year)
+  Lowest: ON, $1,200,000, repeat, 5-year term, financed $960,000: total 129,962, per $100k/yr 2,708
+  Highest: Toronto, $400,000, first-time, 3-year term, financed $320,000: total 42,537, per $100k/yr 4,431
+
+E. CLOSING-COST ITEMS, ON $750k, first-time buyer (CAD)
+  Item                                           Halal     Conv.  Increment  Note
+  Administration fee (provider)                 12,000         0     12,000  provider-set, 2% of financing
+  Legal fees                                     5,000     2,000      3,000  estimates; halal = two lawyers
+  Title insurance                                1,500       500      1,000  estimates
+  Appraisal                                        700         0        700  required by provider; often lender-paid in conventional
+  Land transfer tax, net                        10,675     7,475      3,200  law; relief prorated to 20% share
+  Investment account (buyer's own money)         1,000         0      1,000  not a cost
+  Home inspection (optional)                       700       700          0  excluded from both
+
+F. RATE OBSERVATIONS: 32 rows written to data/rate_observations.csv
+   (Nov 2026 rows use the latest Bank of Canada month, Sep 2026, and say so.)

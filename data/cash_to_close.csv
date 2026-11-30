@@ -1,0 +1,10 @@
+table,price_or_cash,halal,conventional,difference,note
+cash_to_close_ON_FTHB,400000,98275,24191,74084,"CMHC premium added to loan 15,200"
+cash_to_close_ON_FTHB,750000,180875,62215,118660,"CMHC premium added to loan 28,000"
+cash_to_close_ON_FTHB,1200000,287075,117511,169564,"CMHC premium added to loan 44,200"
+max_price_ON_FTHB,50000,187589,650594,-463005,income qualification not modelled
+max_price_ON_FTHB,100000,407309,1057495,-650186,income qualification not modelled
+max_price_ON_FTHB,150000,619174,1464396,-845222,income qualification not modelled
+insured_reference,400000,,76396,,"loan 395,200 incl. premium 15,200 at 4.15%"
+insured_reference,750000,,140729,,"loan 728,000 incl. premium 28,000 at 4.15%"
+insured_reference,1200000,,222151,,"loan 1,149,200 incl. premium 44,200 at 4.15%"

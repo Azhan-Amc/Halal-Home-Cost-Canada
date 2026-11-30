@@ -1,0 +1,47 @@
+A. SCENARIO GRID, 5-year term (full grid with 3- and 4-year terms in data/scenario_grid.csv)
+Province       Price       Buyer      Rate   Admin   Legal     LTT     TOTAL  /100k/yr
+ON           400,000  first-time    35,354   6,400   4,700   3,200    49,654     3,103
+ON           400,000      repeat    35,354   6,400   4,700       0    46,454     2,903
+ON           750,000  first-time    66,289  12,000   4,700   3,200    86,189     2,873
+ON           750,000      repeat    66,289  12,000   4,700       0    82,989     2,766
+ON         1,200,000  first-time   106,062  19,200   4,700   3,200   133,162     2,774
+ON         1,200,000      repeat   106,062  19,200   4,700       0   129,962     2,708
+Toronto      400,000  first-time    35,354   6,400   4,700   6,780    53,234     3,327
+Toronto      400,000      repeat    35,354   6,400   4,700       0    46,454     2,903
+Toronto      750,000  first-time    66,289  12,000   4,700   6,780    89,769     2,992
+Toronto      750,000      repeat    66,289  12,000   4,700       0    82,989     2,766
+Toronto    1,200,000  first-time   106,062  19,200   4,700   6,780   136,742     2,849
+Toronto    1,200,000      repeat   106,062  19,200   4,700       0   129,962     2,708
+BC           400,000  first-time    35,354   6,400   4,700   4,800    51,254     3,203
+BC           400,000      repeat    35,354   6,400   4,700       0    46,454     2,903
+BC           750,000  first-time    66,289  12,000   4,700   6,400    89,389     2,980
+BC           750,000      repeat    66,289  12,000   4,700       0    82,989     2,766
+BC         1,200,000  first-time   106,062  19,200   4,700       0   129,962     2,708
+BC         1,200,000      repeat   106,062  19,200   4,700       0   129,962     2,708
+AB           400,000  first-time    35,354   6,400   4,700       0    46,454     2,903
+AB           400,000      repeat    35,354   6,400   4,700       0    46,454     2,903
+AB           750,000  first-time    66,289  12,000   4,700       0    82,989     2,766
+AB           750,000      repeat    66,289  12,000   4,700       0    82,989     2,766
+AB         1,200,000  first-time   106,062  19,200   4,700       0   129,962     2,708
+AB         1,200,000      repeat   106,062  19,200   4,700       0   129,962     2,708
+SK           400,000  first-time    35,354   6,400   4,700       0    46,454     2,903
+SK           400,000      repeat    35,354   6,400   4,700       0    46,454     2,903
+SK           750,000  first-time    66,289  12,000   4,700       0    82,989     2,766
+SK           750,000      repeat    66,289  12,000   4,700       0    82,989     2,766
+SK         1,200,000  first-time   106,062  19,200   4,700       0   129,962     2,708
+SK         1,200,000      repeat   106,062  19,200   4,700       0   129,962     2,708
+  5-year term: min 46,454  max 136,742
+  Per $100k financed per year, all terms: min 2,708  max 4,431
+
+B. ROBUSTNESS, base case ON $750k first-time 5y
+  Base case                                           86,189        +0
+  Benchmark = insured rate 4.15%                     100,832   +14,643
+  Conventional rate +0.50 (weaker borrower)           71,778   -14,411
+  Conventional rate -0.50 (stronger borrower)        100,546   +14,357
+  Halal rate +0.25 ('from' rate)                      93,684    +7,495
+  Benchmark = bank posted rate 6.19%                  41,954   -44,235
+  Conventional legal/title low                        86,939      +750
+  Conventional legal/title high                       85,389      -800
+  Eqraz posted 7.55% (rate only, indicative)         107,208   +21,019
+
+Saved data/scenario_grid.csv, data/robustness.csv, paper/fig1_rate_gap.png, paper/fig2_breakdown.png

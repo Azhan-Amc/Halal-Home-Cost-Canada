@@ -1,0 +1,10 @@
+check,five_year_extra_cost,change_vs_base
+Base case,86189,0
+Benchmark = insured rate 4.15%,100832,14643
+Conventional rate +0.50 (weaker borrower),71778,-14411
+Conventional rate -0.50 (stronger borrower),100546,14357
+Halal rate +0.25 ('from' rate),93684,7495
+Benchmark = bank posted rate 6.19%,41954,-44235
+Conventional legal/title low,86939,750
+Conventional legal/title high,85389,-800
+"Eqraz posted 7.55% (rate only, indicative)",107208,21019

@@ -1,0 +1,19 @@
+TABLE 1. Cash needed to close, Ontario, first-time buyer
+     Price   Halal down  Halal closing  Halal TOTAL  Conv. down  Conv. closing  Conv. TOTAL  Extra cash
+   400,000       80,000         18,275       98,275      20,000          4,191       24,191      74,084
+   750,000      150,000         30,875      180,875      50,000         12,215       62,215     118,660
+ 1,200,000      240,000         47,075      287,075      95,000         22,511      117,511     169,564
+
+TABLE 2. Most expensive home your savings can close on (cash only, Ontario, first-time buyer)
+   Savings         Halal   Conventional  Halal as % of conv.
+    50,000       187,589        650,594                  29%
+   100,000       407,309      1,057,495                  39%
+   150,000       619,174      1,464,396                  42%
+
+TABLE 3. Reference: insured conventional loan at the minimum down payment, 5-year term
+     Price  Loan incl. premium   Premium   Payment  Interest 5 y
+   400,000             395,200    15,200     2,111        76,396
+   750,000             728,000    28,000     3,889       140,729
+ 1,200,000           1,149,200    44,200     6,139       222,151
+
+Saved data/cash_to_close.csv

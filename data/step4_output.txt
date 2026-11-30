@@ -1,0 +1,52 @@
+BASE CASE: Ontario, $750,000, 20% down, first-time buyer, 5-year term
+
+                                                Conventional         Halal
+Monthly payment                                        3,374         4,183
+Interest / profit over 5 years                       130,629       196,918
+Principal repaid (not a cost)                         71,836        54,088
+Balance owed at renewal                              528,164       545,912
+
+EXTRA COST OF THE HALAL LOAN OVER 5 YEARS, PIECE BY PIECE
+Piece                                              Dollars    Share
+(a) Profit rate 6.85% vs 4.66%                      63,422    73.6%
+(b) Monthly vs semi-annual compounding               2,867     3.3%
+(c) Admin fee 2%                                    12,000    13.9%
+(d) Legal, title, appraisal                          4,700     5.5%
+(e) Land transfer tax (relief on 20% share)          3,200     3.7%
+TOTAL                                               86,189   100.0%
+
+  Order check: (a) alone = 63,422;  (b) alone, at the conventional rate = 1,309
+
+GROUPED
+  Pricing (a+b)               66,289    76.9%
+  Structure (c+d)             16,700    19.4%
+  Public policy (e)            3,200     3.7%
+
+SENSITIVITY
+Case                                                   Total extra
+ON, first-time buyer, conv. legal/title low                 86,939
+ON, first-time buyer, conv. legal/title high                85,389
+ON, repeat buyer, conv. legal/title low                     83,739
+ON, repeat buyer, conv. legal/title high                    82,189
+Toronto, first-time buyer, conv. legal/title low            90,519
+Toronto, first-time buyer, conv. legal/title high           88,969
+Toronto, repeat buyer, conv. legal/title low                83,739
+Toronto, repeat buyer, conv. legal/title high               82,189
+BC, first-time buyer, conv. legal/title low                 90,139
+BC, first-time buyer, conv. legal/title high                88,589
+BC, repeat buyer, conv. legal/title low                     83,739
+BC, repeat buyer, conv. legal/title high                    82,189
+AB, first-time buyer, conv. legal/title low                 83,739
+AB, first-time buyer, conv. legal/title high                82,189
+AB, repeat buyer, conv. legal/title low                     83,739
+AB, repeat buyer, conv. legal/title high                    82,189
+SK, first-time buyer, conv. legal/title low                 83,739
+SK, first-time buyer, conv. legal/title high                82,189
+SK, repeat buyer, conv. legal/title low                     83,739
+SK, repeat buyer, conv. legal/title high                    82,189
+
+ALL-IN EFFECTIVE ANNUAL COST (over the 5-year term, lender charges included)
+  Conventional 4.71%   Halal 7.81%   gap 3.10 points
+  (advertised rates 4.66% vs 6.85%: gap 2.19 points)
+
+Saved data/cost_breakdown.csv

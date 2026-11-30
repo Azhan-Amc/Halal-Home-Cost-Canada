@@ -1,0 +1,48 @@
+HALAL 5-YEAR RATE vs BANK OF CANADA UNINSURED 5y+ CONTRACT RATE (percentage points)
+
+Month       Eqraz  Manzil  BoC unins.  Gap Eqraz  Gap Manzil
+2022-12      8.95                5.22       3.73            
+2023-01      8.95                5.20       3.75            
+2023-02      7.99                5.09       2.90            
+2023-03      8.49                5.11       3.38            
+2023-04      8.49                5.08       3.41            
+2023-05      8.49                5.04       3.45            
+2023-06      8.99                5.12       3.87            
+2023-07      9.50                5.31       4.19            
+2023-08      9.75                5.46       4.29            
+2023-09      9.75                5.69       4.06            
+2023-10      9.75                5.79       3.96            
+2023-11      9.75                6.00       3.75            
+2023-12      9.75                5.96       3.79            
+2024-01      9.25                5.67       3.58            
+2024-02      9.25                5.57       3.68            
+2024-03      9.25                5.51       3.74            
+2024-04      9.25                5.30       3.95            
+2024-05      9.75                5.34       4.41            
+2024-06      9.99                5.21       4.78            
+2024-07      9.99                5.15       4.84            
+2025-01      8.44                4.59       3.85            
+2025-02      8.29                4.61       3.68            
+2025-03      7.99                4.52       3.47            
+2025-04      8.09                4.30       3.79            
+2025-05      8.14    6.80        4.24       3.90        2.56
+2025-07              7.10        4.27                   2.83
+2025-11              6.70        4.26                   2.44
+2026-02      8.71                4.31       4.40            
+2026-11      7.55    6.85                                   
+
+Note: BoC data end in 2026-09; Nov 2026 gaps are left blank (see step 4 for Sep 2026 rate).
+
+SUMMARY
+  Eqraz : 26 months, gap mean 3.87, min 2.90, max 4.84
+          2022: mean gap 3.73 (1 months)
+          2023: mean gap 3.73 (12 months)
+          2024: mean gap 4.14 (7 months)
+          2025: mean gap 3.74 (5 months)
+          2026: mean gap 4.40 (1 months)
+  Manzil: 3 dated sheets with BoC data, gap mean 2.61, min 2.44, max 2.83
+  Level correlation, Eqraz vs BoC uninsured over 26 months: 0.76
+
+  Conflicts between snapshots (later one used): 1
+    2025-02: 8.19 in eqraz_20250217080911.txt -> 8.29 in eqraz_20250504071319.txt
+  Eqraz special offer 2026-02: 7.71% (posted 8.71%)

@@ -1,0 +1,33 @@
+provider,month,rate_type,rate,source,benchmark_month,benchmark_rate,gap
+Eqraz,2022-12,posted,8.95,web.archive.org/web/20230926231048/https://eqraz.com/rates/,2022-12,5.22,3.73
+Eqraz,2023-01,posted,8.95,web.archive.org/web/20230926231048/https://eqraz.com/rates/,2023-01,5.2,3.75
+Eqraz,2023-02,posted,7.99,web.archive.org/web/20230926231048/https://eqraz.com/rates/,2023-02,5.09,2.9
+Eqraz,2023-03,posted,8.49,web.archive.org/web/20230926231048/https://eqraz.com/rates/,2023-03,5.11,3.38
+Eqraz,2023-04,posted,8.49,web.archive.org/web/20240228064731/https://eqraz.com/rates/,2023-04,5.08,3.41
+Eqraz,2023-05,posted,8.49,web.archive.org/web/20240228064731/https://eqraz.com/rates/,2023-05,5.04,3.45
+Eqraz,2023-06,posted,8.99,web.archive.org/web/20240228064731/https://eqraz.com/rates/,2023-06,5.12,3.87
+Eqraz,2023-07,posted,9.5,web.archive.org/web/20240228064731/https://eqraz.com/rates/,2023-07,5.31,4.19
+Eqraz,2023-08,posted,9.75,web.archive.org/web/20240614164707/https://eqraz.com/rates/,2023-08,5.46,4.29
+Eqraz,2023-09,posted,9.75,web.archive.org/web/20240614164707/https://eqraz.com/rates/,2023-09,5.69,4.06
+Eqraz,2023-10,posted,9.75,web.archive.org/web/20240614164707/https://eqraz.com/rates/,2023-10,5.79,3.96
+Eqraz,2023-11,posted,9.75,web.archive.org/web/20240614164707/https://eqraz.com/rates/,2023-11,6.0,3.75
+Eqraz,2023-12,posted,9.75,web.archive.org/web/20240614164707/https://eqraz.com/rates/,2023-12,5.96,3.79
+Eqraz,2024-01,posted,9.25,web.archive.org/web/20240614164707/https://eqraz.com/rates/,2024-01,5.67,3.58
+Eqraz,2024-02,posted,9.25,web.archive.org/web/20240614164707/https://eqraz.com/rates/,2024-02,5.57,3.68
+Eqraz,2024-03,posted,9.25,web.archive.org/web/20240614164707/https://eqraz.com/rates/,2024-03,5.51,3.74
+Eqraz,2024-04,posted,9.25,web.archive.org/web/20240614164707/https://eqraz.com/rates/,2024-04,5.3,3.95
+Eqraz,2024-05,posted,9.75,web.archive.org/web/20240614164707/https://eqraz.com/rates/,2024-05,5.34,4.41
+Eqraz,2024-06,posted,9.99,web.archive.org/web/20240614164707/https://eqraz.com/rates/,2024-06,5.21,4.78
+Eqraz,2024-07,posted,9.99,web.archive.org/web/20241113154912/https://eqraz.com/rates/,2024-07,5.15,4.84
+Eqraz,2025-01,posted,8.44,web.archive.org/web/20250504071319/https://eqraz.com/rates/,2025-01,4.59,3.85
+Eqraz,2025-02,posted,8.29,web.archive.org/web/20250504071319/https://eqraz.com/rates/,2025-02,4.61,3.68
+Eqraz,2025-03,posted,7.99,web.archive.org/web/20250504071319/https://eqraz.com/rates/,2025-03,4.52,3.47
+Eqraz,2025-04,posted,8.09,web.archive.org/web/20250504071319/https://eqraz.com/rates/,2025-04,4.3,3.79
+Eqraz,2025-05,posted,8.14,web.archive.org/web/20250504071319/https://eqraz.com/rates/,2025-05,4.24,3.9
+Manzil,2025-05,'from' rate,6.8,Manzil rate sheet eff. 29 May 2025 (archived 2025-06-12),2025-05,4.24,2.56
+Manzil,2025-07,'from' rate,7.1,Manzil rate sheet eff. 24 Jul 2025 (archived 2025-08-04),2025-07,4.27,2.83
+Manzil,2025-11,'from' rate,6.7,Manzil rate sheet eff. 27 Nov 2025 (archived 2025-12-10),2025-11,4.26,2.44
+Eqraz,2026-02,posted,8.71,web.archive.org/web/20260305082404/https://eqraz.com/rates/,2026-02,4.31,4.4
+Eqraz,2026-02,special offer,7.71,same page as posted rate,2026-02,4.31,3.40
+Eqraz,2026-11,posted,7.55,"eqraz.com/rates, effective 2026-11-13 (step 1)",2026-09,4.66,2.89
+Manzil,2026-11,'from' rate,6.85,Manzil rate sheet eff. 26 Nov 2026 (current),2026-09,4.66,2.19

@@ -1,0 +1,29 @@
+case,piece,dollars,share_pct
+ON_750k_FTHB_mid,(a) Profit rate 6.85% vs 4.66%,63421.5,73.58
+ON_750k_FTHB_mid,(b) Monthly vs semi-annual compounding,2867.35,3.33
+ON_750k_FTHB_mid,(c) Admin fee 2%,12000.0,13.92
+ON_750k_FTHB_mid,"(d) Legal, title, appraisal",4700,5.45
+ON_750k_FTHB_mid,(e) Land transfer tax (relief on 20% share),3200.0,3.71
+ON_750k_FTHB_mid,TOTAL,86188.85,100
+ON_750k_FTHB_low,TOTAL,86938.85,
+ON_750k_FTHB_high,TOTAL,85388.85,
+ON_750k_repeat_low,TOTAL,83738.85,
+ON_750k_repeat_high,TOTAL,82188.85,
+Toronto_750k_FTHB_low,TOTAL,90518.85,
+Toronto_750k_FTHB_high,TOTAL,88968.85,
+Toronto_750k_repeat_low,TOTAL,83738.85,
+Toronto_750k_repeat_high,TOTAL,82188.85,
+BC_750k_FTHB_low,TOTAL,90138.85,
+BC_750k_FTHB_high,TOTAL,88588.85,
+BC_750k_repeat_low,TOTAL,83738.85,
+BC_750k_repeat_high,TOTAL,82188.85,
+AB_750k_FTHB_low,TOTAL,83738.85,
+AB_750k_FTHB_high,TOTAL,82188.85,
+AB_750k_repeat_low,TOTAL,83738.85,
+AB_750k_repeat_high,TOTAL,82188.85,
+SK_750k_FTHB_low,TOTAL,83738.85,
+SK_750k_FTHB_high,TOTAL,82188.85,
+SK_750k_repeat_low,TOTAL,83738.85,
+SK_750k_repeat_high,TOTAL,82188.85,
+ON_750k_FTHB_mid,effective_rate_conv_pct,4.714,
+ON_750k_FTHB_mid,effective_rate_halal_pct,7.814,

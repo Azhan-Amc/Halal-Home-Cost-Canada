@@ -1,0 +1,35 @@
+Check: halal vs uninsured at r=0, $750k ON FTHB = 86,189  (step 4: 86,189)
+OK
+
+TABLE A. Inputs, Ontario, first-time buyer
+     Price   Buyer  Cash at close   Payment  Balance at renewal
+   400,000   halal         98,275     2,231             291,153
+   400,000  unins.         82,975     1,800             281,688
+   400,000 insured         24,191     2,111             344,930
+   750,000   halal        180,875     4,183             545,912
+   750,000  unins.        159,975     3,374             528,164
+   750,000 insured         62,215     3,889             635,398
+ 1,200,000   halal        287,075     6,693             873,459
+ 1,200,000  unins.        258,975     5,399             845,063
+ 1,200,000 insured        117,511     6,139           1,003,021
+
+TABLE B. 5-year cost of the first path vs the second, by return on kept cash (+ = first costs more)
+     Price     r  Halal vs unins.  Halal vs insured  (g) Unins. vs insured
+   400,000    0%           49,654            26,511                -23,143
+   400,000    3%           54,132            39,042                -15,090
+   400,000    5%           57,444            48,465                 -8,979
+   750,000    0%           86,189            45,848                -40,340
+   750,000    3%           93,326            66,395                -26,931
+   750,000    5%           98,588            81,830                -16,758
+ 1,200,000    0%          133,162            72,281                -60,881
+ 1,200,000    3%          143,718           102,263                -41,456
+ 1,200,000    5%          151,488           124,769                -26,719
+
+TABLE C. Break-even return on kept cash (insured and 20%-down conventional end equal)
+     Price   Break-even r
+   400,000          7.61%
+   750,000          7.90%
+ 1,200,000          8.17%
+
+Reading: (g) > 0 means the insured buyer ends richer, so the 20% rule costs the halal
+buyer that much on top of step 4. (g) < 0 means putting 20% down is cheaper in dollars.
